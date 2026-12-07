@@ -9,4 +9,6 @@ Chegar a 1000 seguidores é sinal de que essa história faz sentido para muita g
 
 Seguimos construindo, juntos.
 
+B3G Incorporadora
+
 #B3GIncorporadora #Itapoá #MercadoImobiliário #1000Seguidores
