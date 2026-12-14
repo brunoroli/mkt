@@ -6,11 +6,10 @@ Textos, números e fontes dos dados são os mesmos dos carrosséis originais
 
 ## Sistema
 - **Cores:** Azul Santorini #1A3A53, Azul Céu #C0CFDF, Azul Oceano #011A2B, Off White #F4F3ED.
-  Dourado da marca #C0934B só nos arcos e no logo.
+  Dourado da marca #C0934B só no logo.
 - **Fundos:** foto com degradê Azul Oceano, Azul Santorini (antigo navy), Off White (antigo branco), Azul Céu (antigo dourado).
 - **Títulos e números:** Instrument Serif em caixa alta (substituta gratuita da CoFo Cinema1909, que é paga).
 - **Textos:** Switzer. Destaques em itálico (cor Azul Céu no fundo escuro; sublinhado fino no claro).
-- **Assinatura visual:** arcos geométricos no slide final.
 - **Logo:** arquivo oficial do brandbook (B3G Empreendimentos), sem alterações.
 
 ## Estrutura

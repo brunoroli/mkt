@@ -73,8 +73,6 @@ body.inv .corpo .rotulo{position:static;display:block;margin-bottom:30px}
 body.inv .sub{font-family:Switzer;font-size:36px}
 body.inv .rodape{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding-top:18px}
 
-/* arcos (assinatura visual) */
-.arcos{position:absolute;right:0;bottom:0;width:560px;z-index:1;pointer-events:none}
 /* logo no slide final */
 body.navy:not(.inv) > img.logo{position:absolute;left:80px;bottom:96px;width:190px;z-index:3}
 .big small{font-size:.3em;margin-left:.18em;letter-spacing:0}
