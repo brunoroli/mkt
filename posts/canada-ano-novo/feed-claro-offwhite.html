@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#B07C45; --gold-2:#9A6A3A; --ink:#F5F1EA; --cream:#2B2119; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1350px; background:var(--ink); overflow:hidden; font-family:'Inter',sans-serif; color:var(--cream); }
+  .post { position:relative; width:1080px; height:1350px; overflow:hidden; }
+
+  /* foto: prédio à direita, tom de fim de tarde virando noite */
+  .photo { position:absolute; right:0; top:-60px; width:720px; height:auto;
+           filter:brightness(1) saturate(1.05);
+           -webkit-mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,.3) 10%, rgba(0,0,0,.7) 22%, #000 34%);
+           mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,.3) 10%, rgba(0,0,0,.7) 22%, #000 34%); }
+  .night { position:absolute; inset:0;
+    background:
+      linear-gradient(180deg, rgba(245,241,234,.55) 0%, rgba(245,241,234,0) 22%),
+      linear-gradient(90deg, var(--ink) 0%, var(--ink) 30%, rgba(245,241,234,.9) 35%, rgba(245,241,234,.72) 40%, rgba(245,241,234,.5) 45%, rgba(245,241,234,.3) 50%, rgba(245,241,234,.14) 55%, rgba(245,241,234,.04) 60%, rgba(245,241,234,0) 64%),
+      linear-gradient(0deg, var(--ink) 0%, rgba(245,241,234,.7) 17%, rgba(245,241,234,0) 22%); }
+
+
+  .tag { position:absolute; left:80px; top:84px; display:flex; align-items:center; gap:18px;
+         font-size:20px; letter-spacing:.32em; text-transform:uppercase; color:var(--gold-2); font-weight:500; }
+  .tag::before { content:''; width:56px; height:1.5px; background:var(--gold); }
+
+  .year { position:absolute; left:66px; top:150px; font-family:'Cormorant Garamond',serif; font-weight:400;
+          font-size:300px; line-height:1; letter-spacing:-.02em;
+          background:linear-gradient(180deg, #D2A066 0%, #A8733F 55%, #7A4E26 100%);
+          -webkit-background-clip:text; background-clip:text; color:transparent;
+           }
+
+  .headline { position:absolute; left:80px; top:462px; font-family:'Cormorant Garamond',serif;
+              font-size:112px; line-height:.86; font-weight:400; color:var(--cream); }
+  .headline em { font-style:italic; color:var(--gold-2); }
+
+  .rule { position:absolute; left:80px; top:700px; width:90px; height:2px; background:var(--gold); }
+
+  .sub { position:absolute; left:80px; top:728px; width:520px; font-size:25px; line-height:1.45;
+         font-weight:300; color:rgba(43,33,25,.88); }
+  .sub b { font-weight:500; color:var(--gold-2); }
+
+  .bar { position:absolute; left:0; right:0; bottom:0; height:255px; padding-bottom:26px !important;
+         border-top:1px solid rgba(154,106,58,.45);
+         background:#ECE4D7;
+         display:flex; align-items:center; padding:0 80px; gap:56px; }
+  .price { border:1px solid rgba(154,106,58,.55); border-radius:14px; padding:22px 34px 18px; text-align:center; }
+  .price small { display:block; font-size:17px; letter-spacing:.4em; text-transform:uppercase; color:rgba(43,33,25,.8); margin-bottom:6px; }
+  .price .v { display:flex; align-items:baseline; gap:14px; justify-content:center; }
+  .price .cur, .price .mil { font-size:30px; font-weight:400; }
+  .price .num { font-family:'Inter',sans-serif; font-weight:600; font-size:96px; line-height:.95; color:var(--gold); letter-spacing:-.03em; }
+  .divider { width:1px; height:140px; background:rgba(154,106,58,.4); }
+  .cta { flex:1; }
+  .cta .feliz { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:42px; line-height:1; color:var(--gold-2); }
+  .cta p { font-size:23px; line-height:1.4; font-weight:300; }
+  .cta p b { font-weight:500; color:var(--gold); }
+
+  .brand { position:absolute; right:80px; top:80px; text-align:right; }
+  .brand small { display:block; font-size:12px; letter-spacing:.45em; color:var(--gold-2); }
+  .brand span { font-family:'Cormorant Garamond',serif; font-size:44px; color:var(--cream); line-height:1; }
+
+  .pill { position:absolute; right:80px; top:68px; padding:14px 26px; border-radius:40px;
+          background:rgba(245,241,234,.55); border:1px solid rgba(154,106,58,.6); backdrop-filter:blur(4px);
+          font-size:17px; letter-spacing:.24em; font-weight:600; color:var(--gold-2); text-transform:uppercase; }
+  .stats { position:absolute; left:80px; top:868px; width:470px; display:grid; grid-template-columns:1fr 1fr; row-gap:18px; column-gap:20px; }
+  .stat b { display:block; font-family:'Inter',sans-serif; font-weight:600; letter-spacing:-.02em; font-size:40px; line-height:1; color:var(--gold-2); }
+  .stat span { display:block; margin-top:4px; font-size:15px; letter-spacing:.14em; text-transform:uppercase; color:rgba(43,33,25,.75); }
+  .cta .zap { font-size:17px; letter-spacing:.16em; text-transform:uppercase; color:rgba(43,33,25,.75); margin-top:12px; }
+  .cta .tel { font-size:36px; font-weight:600; color:var(--cream); letter-spacing:-.01em; }
+  .cta .tel small { font-size:18px; font-weight:400; color:rgba(43,33,25,.7); margin-left:14px; letter-spacing:0; }
+  .legal { position:absolute; left:80px; right:80px; bottom:18px; font-size:12.5px; color:rgba(43,33,25,.45); text-align:center; }
+</style>
+</head>
+<body>
+<div class="post">
+  <img class="photo" src="predio.jpg" alt="">
+  <div class="night"></div>
+
+
+  <div class="tag">Itapoá · Santa Catarina</div>
+  <div class="pill">Últimas unidades</div>
+
+  <div class="year">2027</div>
+  <div class="headline">Ano novo,<br><em>casa nova.</em></div>
+  <div class="rule"></div>
+  <p class="sub">Comece 2027 com sacada, churrasqueira e piscina no condomínio.</p>
+  <div class="stats">
+    <div class="stat"><b>6</b><span>unidades no total</span></div>
+    <div class="stat"><b>60 m²</b><span>bem distribuídos</span></div>
+    <div class="stat"><b>2</b><span>quartos (1 suíte)</span></div>
+    <div class="stat"><b>800 m</b><span>da praia</span></div>
+  </div>
+
+  <div class="bar">
+    <div class="price">
+      <small>A partir de</small>
+      <div class="v"><span class="cur">R$</span><span class="num">439</span><span class="mil">MIL</span></div>
+    </div>
+    <div class="divider"></div>
+    <div class="cta">
+      <div class="feliz">Feliz Ano Novo!</div>
+      <div class="zap">WhatsApp · Beto Marcelino</div>
+      <div class="tel">(41) 99515-0017</div>
+    </div>
+  </div>
+  <div class="legal">Imagem ilustrativa. Valores e condições sujeitos a alteração. Financiamento sujeito a aprovação de crédito. R.I. R7-37.913 · residencialcanada.com.br</div>
+</div>
+
+</body>
+</html>

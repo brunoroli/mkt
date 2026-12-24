@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#C8161D; --red-2:#FF4D4F; --ink:#1F1F22; --paper:#F6F1EC; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#555; font-family:'Poppins',sans-serif; color:#fff; }
+  .slide { position:relative; width:1080px; height:1080px; overflow:hidden; background:var(--ink); margin-bottom:20px; }
+  .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(31,31,34,.55) 0%, rgba(31,31,34,0) 28%, rgba(31,31,34,0) 42%, rgba(31,31,34,.85) 68%, var(--ink) 100%); }
+  .brand { position:absolute; left:70px; top:60px; display:flex; align-items:center; gap:18px; }
+  .brand img { width:72px; }
+  .brand span { font-weight:700; letter-spacing:.2em; font-size:22px; line-height:1.15; }
+  .pill { position:absolute; right:70px; top:70px; background:var(--red); padding:14px 30px; border-radius:40px;
+          font-weight:700; font-size:20px; letter-spacing:.12em; }
+  .num { position:absolute; right:70px; top:74px; font-weight:600; font-size:20px; letter-spacing:.2em; color:rgba(255,255,255,.85); }
+  .txt { position:absolute; left:70px; right:70px; bottom:80px; }
+  .kicker { font-weight:700; font-size:22px; letter-spacing:.2em; color:var(--red-2); text-transform:uppercase; margin-bottom:16px; }
+  h1 { font-weight:800; font-size:84px; line-height:1.02; letter-spacing:-.02em; }
+  h1 em { font-style:normal; color:var(--red-2); }
+  h2 { font-weight:800; font-size:70px; line-height:1.04; letter-spacing:-.02em; }
+  h2 em { font-style:normal; color:var(--red-2); }
+  p { margin-top:20px; font-weight:300; font-size:30px; line-height:1.4; color:rgba(255,255,255,.92); }
+  p b { font-weight:600; }
+  .tag { position:absolute; left:70px; top:170px; background:rgba(31,31,34,.75); padding:10px 20px; border-radius:8px; font-size:18px; letter-spacing:.16em; font-weight:600; }
+  .note { position:absolute; right:70px; bottom:30px; font-size:15px; color:rgba(255,255,255,.6); }
+
+  /* slide de dados */
+  .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:0; margin-top:34px; border-top:1px solid rgba(255,255,255,.25); }
+  .stat { padding:24px 0 6px; }
+  .stat b { display:block; font-weight:800; font-size:64px; color:var(--red-2); line-height:1; }
+  .stat span { display:block; margin-top:8px; font-size:20px; letter-spacing:.16em; font-weight:500; text-transform:uppercase; color:rgba(255,255,255,.85); }
+
+  /* slide final */
+  .final { background:var(--ink); }
+  .final .box { position:absolute; left:70px; right:70px; top:300px; border:2px solid var(--red-2); border-radius:28px; background:#4a1a1d; padding:48px 54px; }
+  .final .box small { display:block; font-weight:600; letter-spacing:.2em; font-size:22px; }
+  .final .box .price { font-weight:800; font-size:120px; line-height:1.05; letter-spacing:-.02em; }
+  .final .box .cond { font-size:28px; font-weight:400; margin-top:10px; color:rgba(255,255,255,.9); }
+  .final .cta { position:absolute; left:0; right:0; bottom:0; height:250px; background:var(--red); padding:48px 70px; }
+  .final .cta small { display:block; font-weight:500; letter-spacing:.16em; font-size:22px; }
+  .final .cta strong { display:block; font-weight:800; font-size:58px; margin-top:6px; }
+  .final .cta span { display:block; margin-top:6px; font-size:22px; opacity:.9; }
+  .final .mob { position:absolute; left:70px; top:690px; font-size:28px; font-weight:300; }
+  .final .mob b { font-weight:600; }
+  .final .legal { position:absolute; left:70px; right:70px; top:760px; font-size:16px; color:rgba(255,255,255,.55); line-height:1.4; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide" id="s1">
+  <img class="bg" src="fotos/predio-frente.jpg" style="object-position:50% 40%">
+  <div class="shade"></div>
+  <div class="brand"><img src="fotos/folha.png"><span>RESIDENCIAL<br>CANADÁ</span></div>
+  <div class="pill">ÚLTIMAS UNIDADES</div>
+  <div class="txt">
+    <div class="kicker">Itapoá · Santa Catarina</div>
+    <h1>Imagine morar a <em>800 metros</em> da praia.</h1>
+    <p>Pronto para morar. A partir de <b>R$ 439 mil</b>.</p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" id="s2">
+  <img class="bg" src="fotos/predio-lateral.jpg" style="object-position:50% 45%">
+  <div class="shade"></div>
+  <div class="num">02</div>
+  <div class="txt">
+    <div class="kicker">Pronto para morar</div>
+    <h2>Apenas <em>6 apartamentos</em> de 60 m².</h2>
+    <div class="stats">
+      <div class="stat"><b>2</b><span>quartos (1 suíte)</span></div>
+      <div class="stat"><b>60 m²</b><span>bem distribuídos</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" id="s3">
+  <img class="bg" src="fotos/churrasqueira.jpg" style="object-position:30% 50%">
+  <div class="shade"></div>
+  <div class="num">03</div>
+  <div class="tag">FOTO DO EMPREENDIMENTO</div>
+  <div class="txt">
+    <div class="kicker">Sacada gourmet</div>
+    <h2>Churrasqueira a carvão <em>na sua sacada</em>.</h2>
+    <p>Sala integrada com cozinha e uma sacada que vira extensão do estar.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide" id="s4">
+  <img class="bg" src="fotos/piscina.jpg" style="object-position:50% 70%">
+  <div class="shade"></div>
+  <div class="num">04</div>
+  <div class="tag">FOTO DO EMPREENDIMENTO</div>
+  <div class="txt">
+    <div class="kicker">Lazer no condomínio</div>
+    <h2>Piscina para <em>aproveitar o verão</em>.</h2>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide" id="s5">
+  <img class="bg" src="fotos/gourmet-ilustrativa.jpg" style="object-position:50% 50%">
+  <div class="shade"></div>
+  <div class="num">05</div>
+  <div class="tag">IMAGEM ILUSTRATIVA</div>
+  <div class="txt">
+    <div class="kicker">Espaço gourmet</div>
+    <h2>Para reunir a família e os <em>amigos</em>.</h2>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide" id="s6">
+  <img class="bg" src="fotos/predio-angulo.jpg" style="object-position:50% 40%">
+  <div class="shade"></div>
+  <div class="num">06</div>
+  <div class="txt">
+    <div class="kicker">Localização</div>
+    <h2>Perto da praia, <em>com sossego</em>.</h2>
+    <div class="stats">
+      <div class="stat"><b>800 m</b><span>da praia</span></div>
+      <div class="stat"><b>850 m</b><span>do mercado</span></div>
+      <div class="stat"><b>1.000 m</b><span>da farmácia</span></div>
+      <div class="stat"><b>MCMV</b><span>enquadra*</span></div>
+    </div>
+  </div>
+  <div class="note">*Consulte as regras vigentes.</div>
+</section>
+
+<!-- 7 -->
+<section class="slide final" id="s7">
+  <div class="brand"><img src="fotos/folha.png"><span>RESIDENCIAL<br>CANADÁ</span></div>
+  <div class="pill">ÚLTIMAS UNIDADES</div>
+  <div class="box">
+    <small>APARTAMENTOS A PARTIR DE</small>
+    <div class="price">R$ 439.000</div>
+    <div class="cond">Confira as condições de pagamento.</div>
+  </div>
+  <div class="mob">Consulte a opção de receber a unidade <b>mobiliada</b>.</div>
+  <div class="legal">Valores, condições e disponibilidade sujeitos a alteração sem aviso prévio. Financiamento sujeito a aprovação de crédito. Registro de Incorporação R7-37.913.</div>
+  <div class="cta">
+    <small>CADASTRE-SE E RECEBA AS CONDIÇÕES</small>
+    <strong>Fale com Beto Marcelino</strong>
+    <span>WhatsApp (41) 99515-0017 · residencialcanada.com.br</span>
+  </div>
+</section>
+
+</body>
+</html>
